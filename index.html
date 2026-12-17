@@ -7,10 +7,34 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="card">
+  <header>
+    <nav>
+      <strong>Тестовый сайт</strong>
+      <a href="#about">О нас</a>
+      <a href="#services">Услуги</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </header>
+  <section class="hero">
     <h1>Привет! 👋</h1>
     <p>Это тестовый сайт. Если вы видите эту страницу, значит всё работает.</p>
-    <p class="small">Создано с помощью Claude.</p>
-  </main>
+  </section>
+  <section id="about">
+    <h2>О нас</h2>
+    <p>Здесь будет рассказ о проекте: кто мы, чем занимаемся и почему это интересно. Пока это просто пример текста.</p>
+  </section>
+  <section id="services">
+    <h2>Услуги</h2>
+    <div class="grid">
+      <div class="card"><h3>Услуга 1</h3><p>Краткое описание первой услуги.</p></div>
+      <div class="card"><h3>Услуга 2</h3><p>Краткое описание второй услуги.</p></div>
+      <div class="card"><h3>Услуга 3</h3><p>Краткое описание третьей услуги.</p></div>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>Контакты</h2>
+    <p>Напишите нам: <a href="mailto:example@example.com">example@example.com</a> (тестовый адрес)</p>
+  </section>
+  <footer>Создано с помощью Claude</footer>
 </body>
 </html>
